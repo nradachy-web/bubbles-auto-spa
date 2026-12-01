@@ -189,6 +189,14 @@ export default function Navbar() {
                 {link.label}
               </Link>
             ))}
+            {/* Mobile menu only: an eighth link wraps the desktop bar at 1280 and 1440. */}
+            <Link
+              href="/gift-cards"
+              onClick={() => setOpen(false)}
+              className="t-display flex items-center justify-between py-4 text-[2rem] text-white"
+            >
+              Gift cards
+            </Link>
           </nav>
           <div className="mt-10 grid gap-3">
             <Link href="/contact" onClick={() => setOpen(false)} className="btn btn-solid btn-lg w-full">

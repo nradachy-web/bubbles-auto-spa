@@ -10,6 +10,7 @@ import Reviews from "@/components/sections/Reviews";
 import SpecSheet from "@/components/sections/SpecSheet";
 import QuoteSection from "@/components/sections/QuoteSection";
 import FAQ from "@/components/sections/FAQ";
+import GiftCardBand from "@/components/sections/GiftCardBand";
 import CTABanner from "@/components/sections/CTABanner";
 
 import { SEO, FAQ as FAQ_ITEMS } from "@/lib/constants";
@@ -48,6 +49,7 @@ export default function HomePage() {
       <FoamEdge />
       <QuoteSection />
       <FAQ />
+      <GiftCardBand />
       <CTABanner />
     </>
   );

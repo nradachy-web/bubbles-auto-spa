@@ -16,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/marine-rv-detailing", priority: 0.9 },
     { path: "/gallery", priority: 0.7 },
     { path: "/about", priority: 0.7 },
+    { path: "/gift-cards", priority: 0.6 },
     { path: "/contact", priority: 0.8 },
     ...CITIES.map((c) => ({ path: `/auto-detailing/${c.slug}`, priority: 0.7 })),
   ];

@@ -34,6 +34,9 @@ export const BRAND = {
     "Roseville",
     "Harrison Township",
     "Chesterfield",
+    "Grosse Pointe Shores",
+    "Grosse Pointe Farms",
+    "Grosse Pointe Woods",
     "Royal Oak",
     "Huntington Woods",
     "Pleasant Ridge",
@@ -289,7 +292,7 @@ export const FAQ = [
   },
   {
     q: "What areas do you serve?",
-    a: "We are based in St. Clair Shores and cover Macomb County, including Sterling Heights, Warren, Clinton Township, Shelby Township, Roseville, Harrison Township, and Chesterfield. The mobile rig also runs the Woodward corridor in Oakland County: Royal Oak, Huntington Woods, Pleasant Ridge, Beverly Hills, Birmingham, Bloomfield Township, Bloomfield Hills, and Franklin. If you are nearby and do not see your city listed, call (586) 217-0123 and ask.",
+    a: "We are based in St. Clair Shores and cover Macomb County, including Sterling Heights, Warren, Clinton Township, Shelby Township, Roseville, Harrison Township, and Chesterfield. Down the lake we also come to Grosse Pointe Shores, Grosse Pointe Farms, and Grosse Pointe Woods. The mobile rig also runs the Woodward corridor in Oakland County: Royal Oak, Huntington Woods, Pleasant Ridge, Beverly Hills, Birmingham, Bloomfield Township, Bloomfield Hills, and Franklin. If you are nearby and do not see your city listed, call (586) 217-0123 and ask.",
   },
   {
     q: "What services do you offer?",
@@ -725,6 +728,11 @@ export const SEO: Record<string, { title: string; description: string }> = {
     description:
       "Bubbles Auto Spa is a St. Clair Shores detailer with shop and mobile service, certified Nasiol, 3M, and 3D. Serving Macomb County. Call (586) 217-0123.",
   },
+  "gift-cards": {
+    title: "Detailing Gift Cards | Bubbles Auto Spa, St. Clair Shores MI",
+    description:
+      "Give someone a detail. Bubbles Auto Spa gift cards go toward any service at our St. Clair Shores shop or on a mobile job. Call or text (586) 217-0123.",
+  },
   contact: {
     title: "Contact Bubbles Auto Spa | St. Clair Shores Detailing",
     description:
@@ -825,8 +833,42 @@ export const CITIES: City[] = [
 ];
 
 export const BUSINESS_DESCRIPTION =
-  "Bubbles Auto Spa, LLC is an auto detailing company based in St. Clair Shores, Michigan, serving Macomb County and the Woodward corridor in Oakland County, plus the surrounding metro Detroit area. Operating from a shop at 23525 Little Mack Ave, the business also offers mobile detailing that comes to the customer. Services include exterior detailing, interior detailing, paint correction, ceramic coating, and marine and RV detailing, with every job quoted per vehicle. The team is certified through Nasiol, 3M, and 3D.";
+  "Bubbles Auto Spa, LLC is an auto detailing company based in St. Clair Shores, Michigan, serving Macomb County, Grosse Pointe Shores, Grosse Pointe Farms, and Grosse Pointe Woods, and the Woodward corridor in Oakland County, plus the surrounding metro Detroit area. Operating from a shop at 23525 Little Mack Ave, the business also offers mobile detailing that comes to the customer. Services include exterior detailing, interior detailing, paint correction, ceramic coating, and marine and RV detailing, with every job quoted per vehicle. The team is certified through Nasiol, 3M, and 3D.";
 
+
+// ---------------- GIFT CARDS ----------------
+// Sold through the owner's own Square account. orderUrl is his Square eGift Card order page
+// (Square Dashboard > Payments > Gift Cards > eGift Cards, the link under "Sell eGift Cards
+// Online"). Leave it empty until he sends it: every "buy online" button renders only when it
+// is set, so the page never links to a dead or guessed URL.
+export const GIFT_CARDS = {
+  orderUrl: "" as string,
+  heading: "Gift cards",
+  lede: "Give someone a detail. A Bubbles Auto Spa gift card goes toward any service, at the shop on Little Mack or in their own driveway.",
+  ways: {
+    online: {
+      title: "Online",
+      body: "Pick an amount, pay through Square, and the card goes straight to their inbox.",
+    },
+    shop: {
+      title: "At the shop",
+      body: "Stop by 23525 Little Mack Ave in St. Clair Shores and pick one up.",
+    },
+    phone: {
+      title: "Call or text",
+      body: "Tell us the amount and who it is for, and we will get it ready.",
+    },
+  },
+  using: {
+    title: "Using one",
+    body: "Book like any other detail, by phone, text, or the quote form, and tell us you have a gift card. The balance comes off the price.",
+  },
+  band: {
+    heading: "Give someone a detail.",
+    body: "Bubbles Auto Spa gift cards go toward any service, at the shop or in the driveway.",
+    cta: "Get a gift card",
+  },
+} as const;
 
 // ---------------- TWO WAYS (shop vs mobile) ----------------
 export const TWO_WAYS = {
@@ -842,7 +884,7 @@ export const TWO_WAYS = {
   },
   mobile: {
     title: "Our rig, your driveway",
-    body: "The van and trailer carry water, power, and everything else we need. We come to homes, offices, and marinas across Macomb County and up the Woodward corridor, Royal Oak through Birmingham to Bloomfield Hills, and you do not rearrange your day.",
+    body: "The van and trailer carry water, power, and everything else we need. We come to homes, offices, and marinas across Macomb County, down the lake to Grosse Pointe Shores, Farms, and Woods, and up the Woodward corridor from Royal Oak to Bloomfield Hills, so you do not rearrange your day.",
     photo: "/photos/truck-bubbles.webp",
     alt: "The black Bubbles Auto Spa van, lettered with the name and phone number, parked outside the shop",
     w: 1200,
@@ -874,6 +916,7 @@ export const SPEC_SHEET = {
     { label: "Business", value: "Bubbles Auto Spa, LLC" },
     { label: "Shop", value: "23525 Little Mack Ave, St. Clair Shores, MI 48080" },
     { label: "Mobile coverage", value: "Macomb County: St. Clair Shores, Sterling Heights, Warren, Clinton Township, Shelby Township, Roseville, Harrison Township, Chesterfield" },
+    { label: "Grosse Pointe", value: "Grosse Pointe Shores, Grosse Pointe Farms, Grosse Pointe Woods" },
     { label: "Woodward corridor", value: "Royal Oak, Huntington Woods, Pleasant Ridge, Beverly Hills, Birmingham, Bloomfield Township, Bloomfield Hills, Franklin" },
     { label: "Certifications", value: "Nasiol ceramic coatings, 3M professional products, and 3D detailing chemicals" },
     { label: "Vehicles", value: "Cars, trucks, SUVs, motorcycles, boats, and RVs" },
