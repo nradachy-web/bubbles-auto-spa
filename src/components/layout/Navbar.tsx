@@ -5,11 +5,22 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { BRAND, NAV_LINKS, CTA } from "@/lib/constants";
 import { cn } from "@/lib/utils";
+import { asset } from "@/lib/asset";
 
+/** The owner's logo (Dec 2026), keyed to transparent from its black ground so it sits on the bar either way. */
 function Wordmark({ onClick }: { onClick?: () => void }) {
   return (
-    <Link href="/" onClick={onClick} aria-label={`${BRAND.name} home`} className="t-wordmark whitespace-nowrap text-[13px] sm:text-[14px]">
-      Bubbles Auto Spa
+    <Link href="/" onClick={onClick} aria-label={`${BRAND.name} home`} className="block shrink-0">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src={asset("/photos/logo-wide-320.webp")}
+        alt=""
+        width={320}
+        height={140}
+        decoding="async"
+        fetchPriority="high"
+        className="h-12 w-auto sm:h-14"
+      />
     </Link>
   );
 }

@@ -43,7 +43,15 @@ Type: Archivo (variable, wdth 62 to 125, wght 100 to 900), loaded once via next/
 - Small: 14px, weight 500. Captions 13px, steel/cloud.
 - Numerals in phone numbers: font-stretch 110%, weight 600, tabular figures.
 Scale: 13, 14, 17, 21, 26, 33, 41, 52, 65, 82. h1 = clamp(2.6rem, 6.4vw, 5.1rem). h2 = clamp(2rem, 4.2vw, 3.25rem). h3 = 1.3rem.
-Sentence case everywhere. No all-caps labels except the wordmark, which mirrors the client's own logo.
+Sentence case everywhere. No all-caps labels.
+
+Logo (Dec 2026): the owner's chrome-and-blue "Bubbles Auto Spa" lockup replaced the Archivo text
+wordmark in the nav (48px tall mobile, 56px from sm) and the footer (240px wide). Source is his own
+artwork on pure black, keyed to transparent (alpha = brightest channel, colour un-premultiplied), so
+it reproduces exactly on black and over the hero photo. It is the one exception to "no gradients, no
+glows": it is his mark, used as is. Files: public/photos/logo-wide-320.webp (nav),
+logo-wide-560.webp (footer), public/logo.png (720 square on black, JSON-LD), and the same lockup top
+left on public/og-image.jpg. Only ever place it on black.
 
 Layout
 - Container max 1320px, padding 20px mobile, 40px from lg.

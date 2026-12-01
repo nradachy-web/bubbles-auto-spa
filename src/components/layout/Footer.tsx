@@ -12,13 +12,13 @@ export default function Footer() {
           <div className="lg:col-span-4">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src={asset("/photos/logo-192.webp")}
+              src={asset("/photos/logo-wide-560.webp")}
               alt={BRAND.legalName}
-              width={96}
-              height={96}
+              width={560}
+              height={245}
               loading="lazy"
               decoding="async"
-              className="h-24 w-24"
+              className="h-auto w-[240px]"
             />
             <p className="t-body muted mt-5 max-w-xs">
               A certified detailing shop in St. Clair Shores, and a mobile rig that covers Macomb County.
