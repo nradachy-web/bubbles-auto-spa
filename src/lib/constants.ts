@@ -731,7 +731,7 @@ export const SEO: Record<string, { title: string; description: string }> = {
   "gift-cards": {
     title: "Detailing Gift Cards | Bubbles Auto Spa, St. Clair Shores MI",
     description:
-      "Give someone a detail. Bubbles Auto Spa gift cards go toward any service at our St. Clair Shores shop or on a mobile job. Call or text (586) 217-0123.",
+      "Give someone a detail. Bubbles Auto Spa gift cards go toward any service at our St. Clair Shores shop or on a mobile job. Buy online or call (586) 217-0123.",
   },
   contact: {
     title: "Contact Bubbles Auto Spa | St. Clair Shores Detailing",
@@ -839,16 +839,16 @@ export const BUSINESS_DESCRIPTION =
 // ---------------- GIFT CARDS ----------------
 // Sold through the owner's own Square account. orderUrl is his Square eGift Card order page
 // (Square Dashboard > Payments > Gift Cards > eGift Cards, the link under "Sell eGift Cards
-// Online"). Leave it empty until he sends it: every "buy online" button renders only when it
-// is set, so the page never links to a dead or guessed URL.
+// Online"). He sent it on 2026-12-02 and the order form was checked in a browser. Every
+// "buy online" button renders only when it is set, so an empty string hides them again.
 export const GIFT_CARDS = {
-  orderUrl: "" as string,
+  orderUrl: "https://app.squareup.com/gift/MLC6CANF2N9Z1/order" as string,
   heading: "Gift cards",
   lede: "Give someone a detail. A Bubbles Auto Spa gift card goes toward any service, at the shop on Little Mack or in their own driveway.",
   ways: {
     online: {
       title: "Online",
-      body: "Pick an amount, pay through Square, and the card goes straight to their inbox.",
+      body: "Pick an amount, pay through Square, and the card goes to them by text or email.",
     },
     shop: {
       title: "At the shop",
