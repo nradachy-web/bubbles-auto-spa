@@ -14,7 +14,7 @@ import FoamEdge from "@/components/fx/FoamEdge";
 // Local copy for the nearby section. Candidate for constants.ts as NEARBY_SECTION.
 const NEARBY = {
   heading: "Also serving nearby",
-  lede: `Drop off at the shop in St. Clair Shores, or we come to you across ${BRAND.county}.`,
+  lede: `Drop off at the shop in St. Clair Shores, or we come to you across ${BRAND.county} and Grosse Pointe.`,
   allLead: "Every city we serve: ",
 } as const;
 
@@ -110,6 +110,11 @@ export default function CityTemplate({ city }: { city: City }) {
                   </Link>
                 </Fragment>
               ))}
+              {/* No city pages for these yet, so they are plain text. */}
+              {BRAND.serviceArea
+                .filter((name) => name.startsWith("Grosse Pointe"))
+                .map((name) => `, ${name}`)
+                .join("")}
               .
             </p>
           </div>

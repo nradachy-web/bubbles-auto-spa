@@ -12,8 +12,8 @@ export interface Review {
 export const REVIEWS = {
   heading: "What customers say",
   rating: 5,
-  count: 280,
-  asOf: "September 5, 2026",
+  count: 304,
+  asOf: "December 27, 2026",
   url: "https://maps.google.com/?cid=9324360744266123406",
   items: [
     {"name": "Jim B.", "when": "September 2026", "text": "Honestly blew me away. Took my vehicle to Bubbles Auto Spa and Cody got the paint looking better than the day I bought it. Super smooth finish and zero flaws left behind. Great guy to deal with, wouldn't take my car anywhere else."},
