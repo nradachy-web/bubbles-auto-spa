@@ -34,6 +34,7 @@ export const BRAND = {
     "Roseville",
     "Harrison Township",
     "Chesterfield",
+    "Grosse Pointe",
     "Grosse Pointe Shores",
     "Grosse Pointe Farms",
     "Grosse Pointe Woods",
@@ -292,7 +293,7 @@ export const FAQ = [
   },
   {
     q: "What areas do you serve?",
-    a: "We are based in St. Clair Shores and cover Macomb County, including Sterling Heights, Warren, Clinton Township, Shelby Township, Roseville, Harrison Township, and Chesterfield. Down the lake we also come to Grosse Pointe Shores, Grosse Pointe Farms, and Grosse Pointe Woods. The mobile rig also runs the Woodward corridor in Oakland County: Royal Oak, Huntington Woods, Pleasant Ridge, Beverly Hills, Birmingham, Bloomfield Township, Bloomfield Hills, and Franklin. If you are nearby and do not see your city listed, call (586) 217-0123 and ask.",
+    a: "We are based in St. Clair Shores and cover Macomb County, including Sterling Heights, Warren, Clinton Township, Shelby Township, Roseville, Harrison Township, and Chesterfield. Down the lake we also come to Grosse Pointe, Grosse Pointe Shores, Grosse Pointe Farms, and Grosse Pointe Woods. The mobile rig also runs the Woodward corridor in Oakland County: Royal Oak, Huntington Woods, Pleasant Ridge, Beverly Hills, Birmingham, Bloomfield Township, Bloomfield Hills, and Franklin. If you are nearby and do not see your city listed, call (586) 217-0123 and ask.",
   },
   {
     q: "What services do you offer?",
@@ -833,7 +834,7 @@ export const CITIES: City[] = [
 ];
 
 export const BUSINESS_DESCRIPTION =
-  "Bubbles Auto Spa, LLC is an auto detailing company based in St. Clair Shores, Michigan, serving Macomb County, Grosse Pointe Shores, Grosse Pointe Farms, and Grosse Pointe Woods, and the Woodward corridor in Oakland County, plus the surrounding metro Detroit area. Operating from a shop at 23525 Little Mack Ave, the business also offers mobile detailing that comes to the customer. Services include exterior detailing, interior detailing, paint correction, ceramic coating, and marine and RV detailing, with every job quoted per vehicle. The team is certified through Nasiol, 3M, and 3D.";
+  "Bubbles Auto Spa, LLC is an auto detailing company based in St. Clair Shores, Michigan, serving Macomb County, Grosse Pointe, Grosse Pointe Shores, Grosse Pointe Farms, and Grosse Pointe Woods, and the Woodward corridor in Oakland County, plus the surrounding metro Detroit area. Operating from a shop at 23525 Little Mack Ave, the business also offers mobile detailing that comes to the customer. Services include exterior detailing, interior detailing, paint correction, ceramic coating, and marine and RV detailing, with every job quoted per vehicle. The team is certified through Nasiol, 3M, and 3D.";
 
 
 // ---------------- GIFT CARDS ----------------
@@ -884,7 +885,7 @@ export const TWO_WAYS = {
   },
   mobile: {
     title: "Our rig, your driveway",
-    body: "The van and trailer carry water, power, and everything else we need. We come to homes, offices, and marinas across Macomb County, down the lake to Grosse Pointe Shores, Farms, and Woods, and up the Woodward corridor from Royal Oak to Bloomfield Hills, so you do not rearrange your day.",
+    body: "The van and trailer carry water, power, and everything else we need. We come to homes, offices, and marinas across Macomb County, down the lake to Grosse Pointe and Grosse Pointe Shores, Farms, and Woods, and up the Woodward corridor from Royal Oak to Bloomfield Hills, so you do not rearrange your day.",
     photo: "/photos/truck-bubbles.webp",
     alt: "The black Bubbles Auto Spa van, lettered with the name and phone number, parked outside the shop",
     w: 1200,
@@ -916,7 +917,7 @@ export const SPEC_SHEET = {
     { label: "Business", value: "Bubbles Auto Spa, LLC" },
     { label: "Shop", value: "23525 Little Mack Ave, St. Clair Shores, MI 48080" },
     { label: "Mobile coverage", value: "Macomb County: St. Clair Shores, Sterling Heights, Warren, Clinton Township, Shelby Township, Roseville, Harrison Township, Chesterfield" },
-    { label: "Grosse Pointe", value: "Grosse Pointe Shores, Grosse Pointe Farms, Grosse Pointe Woods" },
+    { label: "Grosse Pointe", value: "Grosse Pointe, Grosse Pointe Shores, Grosse Pointe Farms, Grosse Pointe Woods" },
     { label: "Woodward corridor", value: "Royal Oak, Huntington Woods, Pleasant Ridge, Beverly Hills, Birmingham, Bloomfield Township, Bloomfield Hills, Franklin" },
     { label: "Certifications", value: "Nasiol ceramic coatings, 3M professional products, and 3D detailing chemicals" },
     { label: "Vehicles", value: "Cars, trucks, SUVs, motorcycles, boats, and RVs" },
